@@ -1,0 +1,6 @@
+.env
+env*
+aws_lambda_layer
+.venv
+__pycache__
+agentcore

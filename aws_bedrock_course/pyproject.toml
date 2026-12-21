@@ -1,0 +1,17 @@
+[project]
+name = "aws-bedrock-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aditya Patil", email = "adityapatil0718@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = ["requests","langchain-aws","langchain","dotenv"]
+
+[project.scripts]
+aws-bedrock-course = "aws_bedrock_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
